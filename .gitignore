@@ -1,0 +1,36 @@
+# private credentials
+.env
+*.env
+*_private_env.sh
+*.token
+token
+.hf_cache/
+.cache/
+
+# large/generated artifacts
+outputs/
+logs/
+data/formal/
+data/formal_*/
+data/examples/*.jsonl
+**/quantized/
+**/*quantized*/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.gguf
+*.jsonl
+*.tmp
+*.lock
+*.incomplete
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# OS/editor
+.DS_Store
+.vscode/
+.idea/
